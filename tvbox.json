@@ -1,0 +1,157 @@
+{
+ "name": "手机精选接口 · 9 源 · 2026-12-06",
+ "spider": "",
+ "wallpaper": "",
+ "sites": [
+  {
+   "key": "v1",
+   "name": "优质资源",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v2",
+   "name": "麒麟资源",
+   "type": 1,
+   "api": "https://www.qlys.cc/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v3",
+   "name": "最大资源",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v4",
+   "name": "爱奇艺资源站",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v5",
+   "name": "无尽",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v6",
+   "name": "金鹰资源",
+   "type": 1,
+   "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v7",
+   "name": "最大资源站",
+   "type": 1,
+   "api": "http://zuidazy.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v8",
+   "name": "虎牙资源站",
+   "type": 1,
+   "api": "https://huyazy.net/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "v9",
+   "name": "豪华资源站",
+   "type": 1,
+   "api": "https://haohuazy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  }
+ ],
+ "lives": [
+  {
+   "name": "国内电视 · IPTV-org",
+   "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "港澳台及海外 · YueChan",
+   "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "4K专区 (3台·ffmpeg实测3840x2160)",
+   "url": "https://gist.githubusercontent.com/yifanwang-yet/c2c9263066c0c5d20f50ce9b31d40e7e/raw/libretv-4k.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "zbds IPTV4 (521台·带台标EPG)",
+   "url": "https://live.zbds.top/tv/iptv4.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "vbskycn IPTV4 (6小时自动更新)",
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "aptv 综合源 (含卫视4K条目)",
+   "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "YanG 综合源 (123台)",
+   "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "范明明源镜像",
+   "url": "https://m3u.ibert.me/fmml_ipv6.m3u",
+   "group": "直播"
+  },
+  {
+   "name": "中文频道",
+   "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+   "group": "直播"
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "qiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu",
+  "bilibili"
+ ]
+}
