@@ -1,0 +1,44 @@
+name: 更新合并源
+
+on:
+  schedule:
+    # 每 6 小时跑一次（UTC 时间，北京时间依次是 08:20 / 14:20 / 20:20 / 02:20）
+    - cron: '20 */6 * * *'
+  workflow_dispatch: {}   # 也可以在网页上手动点一下立即跑
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-sources
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 抓取 + 测活 + 生成 merged.json
+        run: python scripts/build.py
+
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add merged.json
+          if git diff --staged --quiet; then
+            echo "内容无变化，跳过提交"
+          else
+            COUNT=$(python -c "import json;d=json.load(open('merged.json',encoding='utf-8'));print(len(d['sources']),'点播/',len(d['liveSources']),'直播')")
+            git commit -m "更新合并源：${COUNT}"
+            git push
+          fi
