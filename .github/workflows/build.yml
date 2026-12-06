@@ -30,6 +30,9 @@ jobs:
       - name: 生成健康清单（去成人 + 接口测活 + 深查能否搜片/拉流）
         run: python scripts/rebuild_from_paste.py
 
+      - name: 生成全量版 merged/mobile/tvbox（137 源存档，不实测不删源）
+        run: python scripts/full_build.py
+
       - name: 提交变更
         run: |
           git config user.name "github-actions[bot]"

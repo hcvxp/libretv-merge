@@ -173,7 +173,8 @@ def main():
     stamp = time.strftime("%Y-%m-%d %H:%M")
     merged = {"name": f"健康源 ({len(out_src)} 点播 / 0 直播) · {stamp}",
               "version": 2, "sources": out_src, "liveSources": []}
-    for f in ("merged.json", "mobile.json", "healthy.json"):
+    # 只写「干净版」；merged/mobile/tvbox 由 full_build.py 从 137 全量存档生成，别覆盖
+    for f in ("healthy.json",):
         json.dump(merged, open(os.path.join(ROOT, f), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
 
@@ -184,11 +185,12 @@ def main():
            "spider": "", "wallpaper": "", "sites": sites, "lives": [],
            "flags": ["youku", "qq", "iqiyi", "qiyi", "letv", "sohu", "tudou",
                      "pptv", "mgtv", "wasu", "bilibili"]}
-    for f in ("tvbox.json", "healthy-tvbox.json"):
+    # 只写「干净版」TVBox；tvbox.json 由 full_build.py 生成
+    for f in ("healthy-tvbox.json",):
         json.dump(cfg, open(os.path.join(ROOT, f), "w", encoding="utf-8"),
                   ensure_ascii=False, indent=1)
 
-    print(f"\n已写入 5 份文件，均 {len(out_src)} 源")
+    print(f"\n已写入 healthy.json / healthy-tvbox.json（{len(out_src)} 源，干净版）")
 
 
 if __name__ == "__main__":
