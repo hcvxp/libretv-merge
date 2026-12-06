@@ -1,5 +1,5 @@
 {
- "name": "影视接口 · 68 源 · 2026-12-06",
+ "name": "影视接口 · 52 源 · 2026-12-06",
  "spider": "",
  "wallpaper": "",
  "sites": [
@@ -275,16 +275,6 @@
   },
   {
    "key": "v28",
-   "name": "杏吧资源站",
-   "type": 1,
-   "api": "https://json.xingba222.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v29",
    "name": "滴滴资源站",
    "type": 1,
    "api": "https://api.ddapi.cc/api.php/provide/vod",
@@ -294,7 +284,7 @@
    "ext": ""
   },
   {
-   "key": "v30",
+   "key": "v29",
    "name": "番茄资源站",
    "type": 1,
    "api": "https://fqzy.me/api.php/provide/vod",
@@ -304,7 +294,7 @@
    "ext": ""
   },
   {
-   "key": "v31",
+   "key": "v30",
    "name": "豪华资源",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod",
@@ -314,7 +304,7 @@
    "ext": ""
   },
   {
-   "key": "v32",
+   "key": "v31",
    "name": "虎牙资源",
    "type": 1,
    "api": "https://www.huyaapi.com/api.php/provide/vod",
@@ -324,7 +314,7 @@
    "ext": ""
   },
   {
-   "key": "v33",
+   "key": "v32",
    "name": "金鹰资源2",
    "type": 1,
    "api": "https://jinyingzy.com/api.php/provide/vod",
@@ -334,7 +324,7 @@
    "ext": ""
   },
   {
-   "key": "v34",
+   "key": "v33",
    "name": "魔都资源",
    "type": 1,
    "api": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -344,7 +334,7 @@
    "ext": ""
   },
   {
-   "key": "v35",
+   "key": "v34",
    "name": "最大资源",
    "type": 1,
    "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -354,7 +344,7 @@
    "ext": ""
   },
   {
-   "key": "v36",
+   "key": "v35",
    "name": "U酷资源",
    "type": 1,
    "api": "https://api.ukuapi88.com/api.php/provide/vod",
@@ -364,7 +354,7 @@
    "ext": ""
   },
   {
-   "key": "v37",
+   "key": "v36",
    "name": "茅台资源",
    "type": 1,
    "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
@@ -374,7 +364,7 @@
    "ext": ""
   },
   {
-   "key": "v38",
+   "key": "v37",
    "name": "紅牛資源",
    "type": 1,
    "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
@@ -384,7 +374,7 @@
    "ext": ""
   },
   {
-   "key": "v39",
+   "key": "v38",
    "name": "閃電資源",
    "type": 1,
    "api": "http://sdzyapi.com/api.php/provide/vod/from/sdm3u8",
@@ -394,7 +384,7 @@
    "ext": ""
   },
   {
-   "key": "v40",
+   "key": "v39",
    "name": "金鹰资源",
    "type": 1,
    "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
@@ -404,7 +394,7 @@
    "ext": ""
   },
   {
-   "key": "v41",
+   "key": "v40",
    "name": "光速资源",
    "type": 1,
    "api": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
@@ -414,7 +404,7 @@
    "ext": ""
   },
   {
-   "key": "v42",
+   "key": "v41",
    "name": "闪电资源",
    "type": 1,
    "api": "http://sdzyapi.com/api.php/provide/vod",
@@ -424,7 +414,7 @@
    "ext": ""
   },
   {
-   "key": "v43",
+   "key": "v42",
    "name": "无尽",
    "type": 1,
    "api": "https://api.wujinapi.com/api.php/provide/vod",
@@ -434,7 +424,7 @@
    "ext": ""
   },
   {
-   "key": "v44",
+   "key": "v43",
    "name": "魔都",
    "type": 1,
    "api": "https://caiji.moduapi.cc/api.php/provide/vod",
@@ -444,7 +434,7 @@
    "ext": ""
   },
   {
-   "key": "v45",
+   "key": "v44",
    "name": "🎬360 资源",
    "type": 1,
    "api": "https://360zyzz.com/api.php/provide/vod",
@@ -454,7 +444,7 @@
    "ext": ""
   },
   {
-   "key": "v46",
+   "key": "v45",
    "name": "🎬非凡资源",
    "type": 1,
    "api": "https://api.ffzyapi.com/api.php/provide/vod",
@@ -464,7 +454,7 @@
    "ext": ""
   },
   {
-   "key": "v47",
+   "key": "v46",
    "name": "🎬金鹰点播",
    "type": 1,
    "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
@@ -474,7 +464,7 @@
    "ext": ""
   },
   {
-   "key": "v48",
+   "key": "v47",
    "name": "🎬暴风资源",
    "type": 1,
    "api": "https://bfzy2.tv/api.php/provide/vod",
@@ -484,7 +474,7 @@
    "ext": ""
   },
   {
-   "key": "v49",
+   "key": "v48",
    "name": "优质资源",
    "type": 1,
    "api": "https://api.yyzy-tv.vip/inc/apijson.php",
@@ -494,7 +484,7 @@
    "ext": ""
   },
   {
-   "key": "v50",
+   "key": "v49",
    "name": "麒麟资源",
    "type": 1,
    "api": "https://www.qlys.cc/api.php/provide/vod",
@@ -504,7 +494,7 @@
    "ext": ""
   },
   {
-   "key": "v51",
+   "key": "v50",
    "name": "极速资源",
    "type": 1,
    "api": "https://jszyapi.com/api.php/provide/vod/at/json",
@@ -514,7 +504,7 @@
    "ext": ""
   },
   {
-   "key": "v52",
+   "key": "v51",
    "name": "百度┃采集",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
@@ -524,160 +514,10 @@
    "ext": ""
   },
   {
-   "key": "v53",
+   "key": "v52",
    "name": "玉兔资源站",
    "type": 1,
    "api": "https://apiyutu.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v54",
-   "name": "老色X资源站",
-   "type": 1,
-   "api": "https://apilsbzy1.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v55",
-   "name": "黑料资源站",
-   "type": 1,
-   "api": "https://heiliaozyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v56",
-   "name": "黄色仓库资源",
-   "type": 1,
-   "api": "https://hsckzy888.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v57",
-   "name": "番号资源站",
-   "type": 1,
-   "api": "http://fhapi9.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v58",
-   "name": "新极品资源站",
-   "type": 1,
-   "api": "https://jipinvip1.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v59",
-   "name": "白嫖资源站",
-   "type": 1,
-   "api": "https://www.kxgav.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v60",
-   "name": "美少女资源站",
-   "type": 1,
-   "api": "https://www.msnii.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v61",
-   "name": "豆豆资源站",
-   "type": 1,
-   "api": "https://api.douapi.cc/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v62",
-   "name": "黄av资源站",
-   "type": 1,
-   "api": "https://www.pgxdy.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v63",
-   "name": "X水机资源站",
-   "type": 1,
-   "api": "https://www.xrbsp.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v64",
-   "name": "香X儿资源站",
-   "type": 1,
-   "api": "https://www.gdlsp.com/api/json.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v65",
-   "name": "🔞黄色仓库",
-   "type": 1,
-   "api": "https://hsckzy.xyz/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v66",
-   "name": "🔞森林资源",
-   "type": 1,
-   "api": "https://beiyong.slapibf.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v67",
-   "name": "麻豆资源站",
-   "type": 1,
-   "api": "https://91md.me/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "v68",
-   "name": "搜av资源站",
-   "type": 1,
-   "api": "https://api.souavzyw.net/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,

@@ -109,6 +109,7 @@ ADULT_NAME_HINTS = [
     "swag", "91", "自拍", "偷拍", "擦边", "情色", "色情", "成人", "三级",
     "网红", "主播", "门事件", "cosplay", "黑丝",
     "黄色", "🔞", "夜色", "羞羞", "蜜桃", "果冻", "天美", "星空传媒",
+    "杏吧", "老色", "搜av", "黄av", "白嫖", "美少女",
 ]
 
 
@@ -275,18 +276,15 @@ def main():
         it.setdefault("_count", 0)
         it["_alive"] = it["_count"] > 0
 
-    # 选源规则：非成人只留存活的；成人站（最后 14 个）不论死活全部保留
-    normal_alive = sorted((x for x in vod.values() if x["_alive"] and not x["isAdult"]),
-                          key=lambda x: -x["_count"])
-    adults = sorted((x for x in vod.values() if x["isAdult"]),
-                    key=lambda x: (not x["_alive"], -x["_count"]))
-    alive = normal_alive + adults
+    # 只保留「存活 + 非成人」的源（用户要求：成人内容全部去掉，失效的也不要）
+    alive = sorted((x for x in vod.values() if x["_alive"] and not x["isAdult"]),
+                   key=lambda x: -x["_count"])
 
-    n_alive = sum(1 for x in alive if x["_alive"])
-    n_adult = len(adults)
-    n_adult_dead = sum(1 for x in adults if not x["_alive"])
-    log(f"  保留 {len(alive)}/{total} 个：正常存活 {len(normal_alive)} + 成人站 {n_adult}"
-        f"（其中失效 {n_adult_dead} 个也照样保留）")
+    n_alive = len(alive)
+    n_adult = sum(1 for x in vod.values() if x["isAdult"])
+    n_dead = sum(1 for x in vod.values() if not x["_alive"] and not x["isAdult"])
+    log(f"  保留 {len(alive)}/{total} 个：存活且非成人 {n_alive}"
+        f"（丢弃成人站 {n_adult} 个、失效源 {n_dead} 个）")
 
     live_alive = []
     if live:
