@@ -50,3 +50,11 @@ jobs:
             git commit -m "更新合并源：${COUNT}"
             git push
           fi
+
+      - name: 刷新 jsdelivr 缓存（否则手机上还是旧内容）
+        continue-on-error: true
+        run: |
+          for f in merged.json mobile.json tvbox.json; do
+            curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" -o /dev/null
+            echo "purged $f"
+          done
