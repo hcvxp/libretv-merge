@@ -1,5 +1,5 @@
 {
- "name": "源清单 (68 点播 / 8 直播) · 2026-12-06 17:31",
+ "name": "源清单 (68 点播 / 9 直播) · 2026-12-06 17:35",
  "version": 2,
  "sources": [
   {
@@ -308,6 +308,10 @@
    "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
   },
   {
+   "name": "港澳台及海外 · YueChan",
+   "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
+  },
+  {
    "name": "4K专区 (3台·ffmpeg实测3840x2160)",
    "url": "https://gist.githubusercontent.com/yifanwang-yet/c2c9263066c0c5d20f50ce9b31d40e7e/raw/libretv-4k.m3u"
   },
@@ -320,12 +324,12 @@
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u"
   },
   {
-   "name": "iptv-org 中国大陆 (507台·含4K条目)",
-   "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
+   "name": "YanG 综合源 (123台)",
+   "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
   },
   {
-   "name": "电影",
-   "url": "https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u"
+   "name": "剧集",
+   "url": "https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u"
   },
   {
    "name": "范明明源镜像",
