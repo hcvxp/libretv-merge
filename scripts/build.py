@@ -274,11 +274,19 @@ def main():
     for it in vod.values():
         it.setdefault("_count", 0)
         it["_alive"] = it["_count"] > 0
-    # 全量保留：活着的在前、成人站最后，失效的也留在列表里（用户要求 137 个都不删）
-    alive = sorted(vod.values(), key=lambda x: (x["isAdult"], not x["_alive"], -x["_count"]))
+
+    # 选源规则：非成人只留存活的；成人站（最后 14 个）不论死活全部保留
+    normal_alive = sorted((x for x in vod.values() if x["_alive"] and not x["isAdult"]),
+                          key=lambda x: -x["_count"])
+    adults = sorted((x for x in vod.values() if x["isAdult"]),
+                    key=lambda x: (not x["_alive"], -x["_count"]))
+    alive = normal_alive + adults
+
     n_alive = sum(1 for x in alive if x["_alive"])
-    n_adult = sum(1 for x in alive if x["isAdult"])
-    log(f"  点播共 {len(alive)}/{total} 个全部保留（存活 {n_alive}，失效 {total - n_alive}，成人站 {n_adult} 个排末尾）")
+    n_adult = len(adults)
+    n_adult_dead = sum(1 for x in adults if not x["_alive"])
+    log(f"  保留 {len(alive)}/{total} 个：正常存活 {len(normal_alive)} + 成人站 {n_adult}"
+        f"（其中失效 {n_adult_dead} 个也照样保留）")
 
     live_alive = []
     if live:

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把 merged.json 全量转成手机端用的 mobile.json（不做存活/测速过滤，一个都不删）。"""
+"""把 merged.json 全量转成手机端用的 mobile.json（存活源 + 全部成人站，由 build.py 决定，这里只做格式转换）。"""
 
 import json
 import os
@@ -14,7 +14,7 @@ sources = d.get("sources", [])
 lives = d.get("liveSources", [])
 
 payload = {
-    "name": f"全量源 ({len(sources)} 点播 / {len(lives)} 直播) · {time.strftime('%Y-%m-%d %H:%M')}",
+    "name": f"源清单 ({len(sources)} 点播 / {len(lives)} 直播) · {time.strftime('%Y-%m-%d %H:%M')}",
     "version": 2,
     "sources": sources,
     "liveSources": lives,
@@ -22,4 +22,4 @@ payload = {
 
 out = os.path.join(ROOT, "mobile.json")
 json.dump(payload, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(f"写入 {out}：{len(sources)} 点播 / {len(lives)} 直播（全量，未过滤）")
+print(f"写入 {out}：{len(sources)} 点播 / {len(lives)} 直播（已按存活筛过）")

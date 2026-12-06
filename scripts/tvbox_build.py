@@ -28,7 +28,7 @@ lives = [{"name": l["name"], "url": l["url"], "group": "直播"}
          for l in d.get("liveSources", [])[:10]]
 
 cfg = {
-    "name": f"手机精选接口 · {len(sites)} 源 · {time.strftime('%Y-%m-%d')}",
+    "name": f"影视接口 · {len(sites)} 源 · {time.strftime('%Y-%m-%d')}",
     "spider": "",
     "wallpaper": "",
     "sites": sites,
