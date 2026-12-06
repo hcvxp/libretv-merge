@@ -64,7 +64,7 @@ OUT_FILE = os.path.join(ROOT_DIR, "merged.json")
 
 PROBE_TIMEOUT = 8          # 单个源测活超时（秒）
 PROBE_WORKERS = 40         # 并发数
-MAX_VOD = 100              # LibreTV 点播源上限
+MAX_VOD = 300              # 全量保留，不再按存活砍
 MAX_LIVE = 50              # LibreTV 直播源上限
 MIN_KEEP = 15              # 存活数低于此值视为异常，不覆盖旧文件
 
@@ -271,9 +271,14 @@ def main():
             log(f"  复测救回 {len(rescue)} 个")
 
     # 非成人源排前面，同组内按片数从多到少
-    alive.sort(key=lambda x: (x["isAdult"], -x["_count"]))
+    for it in vod.values():
+        it.setdefault("_count", 0)
+        it["_alive"] = it["_count"] > 0
+    # 全量保留：活着的在前、成人站最后，失效的也留在列表里（用户要求 137 个都不删）
+    alive = sorted(vod.values(), key=lambda x: (x["isAdult"], not x["_alive"], -x["_count"]))
+    n_alive = sum(1 for x in alive if x["_alive"])
     n_adult = sum(1 for x in alive if x["isAdult"])
-    log(f"  点播存活 {len(alive)}/{total}，失效 {dead}（其中成人站 {n_adult} 个，排在末尾）")
+    log(f"  点播共 {len(alive)}/{total} 个全部保留（存活 {n_alive}，失效 {total - n_alive}，成人站 {n_adult} 个排末尾）")
 
     live_alive = []
     if live:
@@ -283,8 +288,8 @@ def main():
                     live_alive.append(item)
         log(f"  直播存活 {len(live_alive)}/{len(live)}")
 
-    if len(alive) < MIN_KEEP:
-        log(f"\n!! 存活仅 {len(alive)} 个（低于阈值 {MIN_KEEP}），判定为网络异常，"
+    if n_alive < MIN_KEEP:
+        log(f"\n!! 存活仅 {n_alive} 个（低于阈值 {MIN_KEEP}），判定为网络异常，"
             f"保留旧文件不覆盖。")
         sys.exit(1)
 
@@ -308,7 +313,7 @@ def main():
     tz = timezone(timedelta(hours=8))
     now = datetime.now(tz).strftime("%Y-%m-%d %H:%M")
     payload = {
-        "name": f"合并源 ({len(sources)} 点播 / {len(lives)} 直播) · {now}",
+        "name": f"全量源 ({len(sources)} 点播 / {len(lives)} 直播) · {now}",
         "version": 2,
         "sources": sources,
         "liveSources": lives,
