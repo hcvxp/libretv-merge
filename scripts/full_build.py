@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""从 extras/full-137.json（全量存档）生成 merged.json / mobile.json / tvbox.json。
+"""从 extras/keep-ab.json（A+B 精选）生成 merged.json / mobile.json / tvbox.json。
 
 和 rebuild_from_paste.py 的分工：
   - rebuild_from_paste.py  -> healthy.json / healthy-tvbox.json（21 个干净源，每次实测）
-  - full_build.py          -> merged.json / mobile.json / tvbox.json（137 全量，原样保留）
+  - full_build.py          -> merged.json / mobile.json / tvbox.json（A+B 共 64 个）
+
+C 类（打不开的 73 个）已剔除；原始 137 存档仍在 extras/full-137.json，需要回滚时改 ARCHIVE 即可。
 """
 
 import json
@@ -13,7 +15,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-ARCHIVE = os.path.join(ROOT, "extras", "full-137.json")
+ARCHIVE = os.path.join(ROOT, "extras", "keep-ab.json")
 
 
 def main():
@@ -28,7 +30,7 @@ def main():
     stamp = time.strftime("%Y-%m-%d %H:%M")
     n_adult = sum(1 for s in srcs if s.get("isAdult"))
     out = {
-        "name": f"全量源 ({len(srcs)} 点播 / {len(lives)} 直播) · {stamp}",
+        "name": f"精选源 A+B ({len(srcs)} 点播 / {len(lives)} 直播) · {stamp}",
         "version": 2,
         "sources": srcs,
         "liveSources": lives,
@@ -41,7 +43,7 @@ def main():
               "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": ""}
              for i, s in enumerate(srcs, 1)]
     cfg = {
-        "name": f"全量影视接口 · {len(sites)} 源 · {time.strftime('%Y-%m-%d')}",
+        "name": f"精选影视接口 A+B · {len(sites)} 源 · {time.strftime('%Y-%m-%d')}",
         "spider": "",
         "wallpaper": "",
         "sites": sites,
@@ -53,7 +55,7 @@ def main():
     json.dump(cfg, open(os.path.join(ROOT, "tvbox.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
 
-    print(f"全量版已生成：{len(srcs)} 点播 / {len(lives)} 直播"
+    print(f"精选版已生成：{len(srcs)} 点播 / {len(lives)} 直播"
           f"（成人站 {n_adult} 个排末尾）")
 
 
