@@ -28,8 +28,8 @@ KEYWORDS = ["流浪地球", "速度与激情", "唐人街探案"]
 API_TIMEOUT = 4
 SPEED_SECONDS = 4
 SPEED_WORKERS = 6
-MAX_KEEP = 18
-MIN_SPEED_KB = 55          # 实测国内到这些免费 CDN 普遍只有 60~150KB/s，门槛别定太高
+MAX_KEEP = 32
+MIN_SPEED_KB = 1           # 只要测得出速度就收，按速度排序；过滤交给排序而不是砍掉
 
 UA = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -116,6 +116,7 @@ def job(src):
         return None
     kb, note = measure(url)
     return {"name": src["name"], "url": src["url"], "detail": src.get("detail"),
+            "adult": bool(src.get("isAdult")),
             "kb": round(kb), "latency": round(latency, 1), "note": note}
 
 
@@ -126,8 +127,9 @@ def main():
         adult = _b.looks_adult
     except Exception:
         adult = lambda n, f: bool(f)
-    srcs = [s for s in data.get("sources", [])
-            if not adult(s.get("name", ""), bool(s.get("isAdult")))]
+    srcs = list(data.get("sources", []))
+    for s_ in srcs:
+        s_["isAdult"] = bool(s_.get("isAdult")) or adult(s_.get("name", ""), False)
     log(f"候选 {len(srcs)} 个，开始测速（每个最多 {SPEED_SECONDS}s）...")
 
     rows = []
@@ -138,7 +140,7 @@ def main():
             if i % 10 == 0:
                 log(f"  进度 {i}/{len(srcs)}")
 
-    rows.sort(key=lambda r: -r["kb"])
+    rows.sort(key=lambda r: (r["adult"], -r["kb"]))
     keep = [r for r in rows if r["kb"] >= MIN_SPEED_KB][:MAX_KEEP]
     log(f"\n测出可用 {len(rows)} 个，达到 {MIN_SPEED_KB}KB/s 的 {len(keep)} 个：")
     for r in keep:
@@ -153,6 +155,8 @@ def main():
         e = {"name": r["name"], "url": r["url"]}
         if r.get("detail"):
             e["detail"] = r["detail"]
+        if r.get("adult"):
+            e["isAdult"] = True
         sources.append(e)
 
     payload = {

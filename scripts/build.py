@@ -23,6 +23,7 @@ from datetime import datetime, timezone, timedelta
 
 # 上游订阅地址。优先用镜像（国内/海外都稳），失败时自动回退到原始地址。
 UPSTREAM = [
+    ("手动补充 49 源", ["extras/manual-49.json"]),  # 仓库内本地文件，不走网络
     ("e915779 自动更新", [
         "https://cdn.jsdelivr.net/gh/e915779-rgb/libretv-sources@main/sources.json",
         "https://raw.githubusercontent.com/e915779-rgb/libretv-sources/main/sources.json",
@@ -58,7 +59,8 @@ UPSTREAM = [
     ]),
 ]
 
-OUT_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "merged.json")
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT_FILE = os.path.join(ROOT_DIR, "merged.json")
 
 PROBE_TIMEOUT = 8          # 单个源测活超时（秒）
 PROBE_WORKERS = 40         # 并发数
@@ -90,7 +92,11 @@ def fetch_sub(name, urls):
     """按顺序尝试多个镜像，第一个成功的就用。"""
     for url in urls:
         try:
-            data = json.loads(http_get(url))
+            if url.startswith("http"):
+                data = json.loads(http_get(url))
+            else:
+                with open(os.path.join(ROOT_DIR, url), encoding="utf-8") as f:
+                    data = json.load(f)
             return data, url
         except Exception as e:
             log(f"  [{name}] 镜像失败 {type(e).__name__}: {url[:60]}")
@@ -166,13 +172,13 @@ def collect(data):
     return out
 
 
-def probe(item):
+def probe(item, timeout=None):
     """请求一次列表接口，能返回非空 list 就算存活。"""
     api = item["url"]
     sep = "&" if "?" in api else "?"
     url = f"{api}{sep}ac=videolist&pg=1"
     try:
-        raw = http_get(url, timeout=PROBE_TIMEOUT)
+        raw = http_get(url, timeout=timeout or PROBE_TIMEOUT)
         data = json.loads(raw)
         lst = data.get("list")
         if isinstance(lst, list) and lst:
@@ -232,6 +238,7 @@ def main():
 
     log("\n=== 2/3 测活（这一步最慢，约 1-2 分钟）===")
     alive = []
+    dead_items = []
     dead = 0
     done = 0
     total = len(vod)
@@ -245,8 +252,23 @@ def main():
                 alive.append(item)
             else:
                 dead += 1
+                dead_items.append(item)
             if done % 20 == 0 or done == total:
                 log(f"  进度 {done}/{total}  存活 {len(alive)}")
+
+    # 第一轮失败的再给一次机会（很多源只是慢，不是真死）
+    if dead_items:
+        log(f"  二次复测 {len(dead_items)} 个慢源（超时放宽到 15s）...")
+        rescue = []
+        with ThreadPoolExecutor(20) as ex:
+            for item, cnt in ex.map(lambda it: probe(it, 15), dead_items):
+                if cnt:
+                    item["_count"] = cnt
+                    rescue.append(item)
+        if rescue:
+            alive.extend(rescue)
+            dead -= len(rescue)
+            log(f"  复测救回 {len(rescue)} 个")
 
     # 非成人源排前面，同组内按片数从多到少
     alive.sort(key=lambda x: (x["isAdult"], -x["_count"]))

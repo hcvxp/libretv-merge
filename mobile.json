@@ -1,46 +1,138 @@
 {
- "name": "手机精选源 (9 个 · 实测可播) · 2026-12-06 14:26",
+ "name": "手机精选源 (30 个 · 实测可播) · 2026-12-06 15:51",
  "version": 2,
  "sources": [
-  {
-   "name": "优质资源",
-   "url": "https://api.yyzy-tv.vip/inc/apijson.php"
-  },
-  {
-   "name": "麒麟资源",
-   "url": "https://www.qlys.cc/api.php/provide/vod"
-  },
   {
    "name": "最大资源",
    "url": "https://api.zuidapi.com/api.php/provide/vod"
   },
   {
    "name": "爱奇艺资源站",
-   "url": "https://iqiyizyapi.com/api.php/provide/vod",
-   "detail": "https://iqiyizyapi.com"
+   "url": "https://iqiyizyapi.com/api.php/provide/vod"
   },
   {
    "name": "无尽",
    "url": "https://api.wujinapi.com/api.php/provide/vod"
   },
   {
+   "name": "豪华资源",
+   "url": "https://hhzyapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "麒麟资源",
+   "url": "https://www.qlys.cc/api.php/provide/vod"
+  },
+  {
+   "name": "虎牙资源站",
+   "url": "https://huyazy.net/api.php/provide/vod"
+  },
+  {
+   "name": "红牛资源站",
+   "url": "http://hongniuzy2.com/api.php/provide/vod"
+  },
+  {
+   "name": "虎牙资源",
+   "url": "https://www.huyaapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "豪华资源站",
+   "url": "https://haohuazy.com/api.php/provide/vod"
+  },
+  {
+   "name": "光速资源站",
+   "url": "https://api.guangsuapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "金鹰资源2",
+   "url": "https://jinyingzy.com/api.php/provide/vod"
+  },
+  {
    "name": "金鹰资源",
    "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8"
   },
   {
-   "name": "最大资源站",
-   "url": "http://zuidazy.me/api.php/provide/vod",
-   "detail": "http://zuidazy.me"
+   "name": "🎬暴风资源",
+   "url": "https://bfzy2.tv/api.php/provide/vod"
   },
   {
-   "name": "虎牙资源站",
-   "url": "https://huyazy.net/api.php/provide/vod",
-   "detail": "https://huyazy.net"
+   "name": "百度云资源站",
+   "url": "https://api.apibdzy.com/api.php/provide/vod"
   },
   {
-   "name": "豪华资源站",
-   "url": "https://haohuazy.com/api.php/provide/vod",
-   "detail": "https://haohuazy.com"
+   "name": "猫眼资源",
+   "url": "https://api.maoyanapi.top/api.php/provide/vod"
+  },
+  {
+   "name": "非凡资源站",
+   "url": "https://ffzy5.tv/api.php/provide/vod"
+  },
+  {
+   "name": "森林资源站",
+   "url": "https://slapibf.com/api.php/provide/vod"
+  },
+  {
+   "name": "155资源站",
+   "url": "https://155api.com/api.php/provide/vod"
+  },
+  {
+   "name": "魔都资源",
+   "url": "https://www.mdzyapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "360资源站",
+   "url": "https://360zy.com/api.php/provide/vod"
+  },
+  {
+   "name": "🎬金鹰点播",
+   "url": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
+   "detail": "https://jinyingzy.com"
+  },
+  {
+   "name": "U酷资源",
+   "url": "https://api.ukuapi88.com/api.php/provide/vod"
+  },
+  {
+   "name": "🎬非凡资源",
+   "url": "https://api.ffzyapi.com/api.php/provide/vod",
+   "detail": "https://cj.ffzyapi.com"
+  },
+  {
+   "name": "🎬360 资源",
+   "url": "https://360zyzz.com/api.php/provide/vod",
+   "detail": "https://360zy.com"
+  },
+  {
+   "name": "黄色仓库资源",
+   "url": "https://hsckzy888.com/api.php/provide/vod",
+   "isAdult": true
+  },
+  {
+   "name": "X水机资源站",
+   "url": "https://www.xrbsp.com/api/json.php",
+   "detail": "https://www.xrbsp.com",
+   "isAdult": true
+  },
+  {
+   "name": "黑料资源站",
+   "url": "https://heiliaozyapi.com/api.php/provide/vod",
+   "isAdult": true
+  },
+  {
+   "name": "白嫖资源站",
+   "url": "https://www.kxgav.com/api/json.php",
+   "detail": "https://www.kxgav.com",
+   "isAdult": true
+  },
+  {
+   "name": "番号资源站",
+   "url": "http://fhapi9.com/api.php/provide/vod",
+   "isAdult": true
+  },
+  {
+   "name": "🔞森林资源",
+   "url": "https://beiyong.slapibf.com/api.php/provide/vod",
+   "detail": "https://slapibf.com",
+   "isAdult": true
   }
  ],
  "liveSources": [
@@ -65,6 +157,10 @@
    "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u"
   },
   {
+   "name": "iptv-org 中国大陆 (507台·含4K条目)",
+   "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
+  },
+  {
    "name": "aptv 综合源 (含卫视4K条目)",
    "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
   },
@@ -73,12 +169,12 @@
    "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u"
   },
   {
-   "name": "范明明源镜像",
-   "url": "https://m3u.ibert.me/fmml_ipv6.m3u"
+   "name": "电影",
+   "url": "https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u"
   },
   {
-   "name": "中文频道",
-   "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
+   "name": "剧集",
+   "url": "https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/series.m3u"
   }
  ]
 }
