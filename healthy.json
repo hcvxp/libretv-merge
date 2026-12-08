@@ -1,7 +1,19 @@
 {
- "name": "健康源 (29 点播 / 0 直播) · 2026-12-08 02:03",
+ "name": "健康源 (30 点播 / 0 直播) · 2026-12-08 09:47",
  "version": 2,
  "sources": [
+  {
+   "name": "桃花资源站",
+   "url": "https://thzy1.me/api.php/provide/vod"
+  },
+  {
+   "name": "番茄资源站",
+   "url": "https://fqzy.me/api.php/provide/vod"
+  },
+  {
+   "name": "精品X资源站",
+   "url": "https://www.jingpinx.com/api.php/provide/vod"
+  },
   {
    "name": "小鸡资源站",
    "url": "https://api.xiaojizy.live/provide/vod"
@@ -39,14 +51,6 @@
    "url": "https://slapibf.com/api.php/provide/vod"
   },
   {
-   "name": "桃花资源站",
-   "url": "https://thzy1.me/api.php/provide/vod"
-  },
-  {
-   "name": "番茄资源站",
-   "url": "https://fqzy.me/api.php/provide/vod"
-  },
-  {
    "name": "JKUN资源站",
    "url": "https://jkunzyapi.com/api.php/provide/vod"
   },
@@ -55,8 +59,8 @@
    "url": "https://apidanaizi.com/api.php/provide/vod"
   },
   {
-   "name": "精品X资源站",
-   "url": "https://www.jingpinx.com/api.php/provide/vod"
+   "name": "玉兔资源站",
+   "url": "https://apiyutu.com/api.php/provide/vod"
   },
   {
    "name": "艾旦资源站",
