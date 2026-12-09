@@ -1,5 +1,5 @@
 {
- "name": "健康源 (30 点播 / 0 直播) · 2026-12-08 18:31",
+ "name": "健康源 (29 点播 / 0 直播) · 2026-12-09 11:28",
  "version": 2,
  "sources": [
   {
@@ -13,10 +13,6 @@
   {
    "name": "精品X资源站",
    "url": "https://www.jingpinx.com/api.php/provide/vod"
-  },
-  {
-   "name": "小鸡资源站",
-   "url": "https://api.xiaojizy.live/provide/vod"
   },
   {
    "name": "爱奇艺资源站",
