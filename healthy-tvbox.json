@@ -5,96 +5,6 @@
  "sites": [
   {
    "key": "h1",
-   "name": "辣椒资源站",
-   "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h2",
-   "name": "鲨鱼资源站",
-   "type": 1,
-   "api": "https://shayuapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h3",
-   "name": "桃花资源站",
-   "type": 1,
-   "api": "https://thzy1.me/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h4",
-   "name": "番茄资源站",
-   "type": 1,
-   "api": "https://fqzy.me/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h5",
-   "name": "精品X资源站",
-   "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h6",
-   "name": "乐播资源站",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h7",
-   "name": "爱奇艺资源站",
-   "type": 1,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h8",
-   "name": "爱坤资源站",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h9",
-   "name": "暴风资源站",
-   "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h10",
    "name": "无尽资源站",
    "type": 1,
    "api": "https://api.wujinapi.me/api.php/provide/vod",
@@ -104,10 +14,100 @@
    "ext": ""
   },
   {
-   "key": "h11",
+   "key": "h2",
    "name": "最大资源站",
    "type": 1,
    "api": "http://zuidazy.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h3",
+   "name": "辣椒资源站",
+   "type": 1,
+   "api": "https://apilj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h4",
+   "name": "鲨鱼资源站",
+   "type": 1,
+   "api": "https://shayuapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h5",
+   "name": "桃花资源站",
+   "type": 1,
+   "api": "https://thzy1.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h6",
+   "name": "番茄资源站",
+   "type": 1,
+   "api": "https://fqzy.me/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h7",
+   "name": "精品X资源站",
+   "type": 1,
+   "api": "https://www.jingpinx.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h8",
+   "name": "乐播资源站",
+   "type": 1,
+   "api": "https://lbapi9.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h9",
+   "name": "爱奇艺资源站",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h10",
+   "name": "爱坤资源站",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h11",
+   "name": "暴风资源站",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -135,6 +135,16 @@
   },
   {
    "key": "h14",
+   "name": "小鸡资源站",
+   "type": 1,
+   "api": "https://api.xiaojizy.live/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h15",
    "name": "JKUN资源站",
    "type": 1,
    "api": "https://jkunzyapi.com/api.php/provide/vod",
@@ -144,7 +154,7 @@
    "ext": ""
   },
   {
-   "key": "h15",
+   "key": "h16",
    "name": "大X子资源站",
    "type": 1,
    "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -154,20 +164,10 @@
    "ext": ""
   },
   {
-   "key": "h16",
+   "key": "h17",
    "name": "玉兔资源站",
    "type": 1,
    "api": "https://apiyutu.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h17",
-   "name": "艾旦资源站",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
