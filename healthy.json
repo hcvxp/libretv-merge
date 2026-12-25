@@ -1,5 +1,5 @@
 {
- "name": "健康源 (28 点播 / 0 直播) · 2026-12-24 22:58",
+ "name": "健康源 (28 点播 / 0 直播) · 2026-12-25 06:04",
  "version": 2,
  "sources": [
   {
@@ -9,10 +9,6 @@
   {
    "name": "鲨鱼资源站",
    "url": "https://shayuapi.com/api.php/provide/vod"
-  },
-  {
-   "name": "小鸡资源站",
-   "url": "https://api.xiaojizy.live/provide/vod"
   },
   {
    "name": "桃花资源站",
@@ -69,6 +65,10 @@
   {
    "name": "玉兔资源站",
    "url": "https://apiyutu.com/api.php/provide/vod"
+  },
+  {
+   "name": "艾旦资源站",
+   "url": "https://lovedan.net/api.php/provide/vod"
   },
   {
    "name": "豪华资源站",
