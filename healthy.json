@@ -1,11 +1,7 @@
 {
- "name": "健康源 (29 点播 / 0 直播) · 2026-12-25 22:58",
+ "name": "健康源 (28 点播 / 0 直播) · 2026-12-26 05:56",
  "version": 2,
  "sources": [
-  {
-   "name": "无尽资源站",
-   "url": "https://api.wujinapi.me/api.php/provide/vod"
-  },
   {
    "name": "最大资源站",
    "url": "http://zuidazy.me/api.php/provide/vod"
@@ -47,12 +43,12 @@
    "url": "https://ikunzyapi.com/api.php/provide/vod"
   },
   {
-   "name": "小鸡资源站",
-   "url": "https://api.xiaojizy.live/provide/vod"
-  },
-  {
    "name": "暴风资源站",
    "url": "https://bfzyapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "无尽资源站",
+   "url": "https://api.wujinapi.me/api.php/provide/vod"
   },
   {
    "name": "155资源站",
