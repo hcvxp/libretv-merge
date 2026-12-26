@@ -1,5 +1,5 @@
 {
- "name": "健康源 (27 点播 / 0 直播) · 2026-12-26 13:09",
+ "name": "健康源 (27 点播 / 0 直播) · 2026-12-26 21:52",
  "version": 2,
  "sources": [
   {
@@ -31,16 +31,16 @@
    "url": "https://www.jingpinx.com/api.php/provide/vod"
   },
   {
-   "name": "艾旦资源站",
-   "url": "https://lovedan.net/api.php/provide/vod"
-  },
-  {
    "name": "乐播资源站",
    "url": "https://lbapi9.com/api.php/provide/vod"
   },
   {
    "name": "爱奇艺资源站",
    "url": "https://iqiyizyapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "爱坤资源站",
+   "url": "https://ikunzyapi.com/api.php/provide/vod"
   },
   {
    "name": "暴风资源站",
@@ -103,12 +103,12 @@
    "url": "https://360zy.com/api.php/provide/vod"
   },
   {
-   "name": "爱坤资源站",
-   "url": "https://ikunzyapi.com/api.php/provide/vod"
-  },
-  {
    "name": "滴滴资源站",
    "url": "https://api.ddapi.cc/api.php/provide/vod"
+  },
+  {
+   "name": "百度云资源站",
+   "url": "https://api.apibdzy.com/api.php/provide/vod"
   }
  ],
  "liveSources": []

@@ -75,16 +75,6 @@
   },
   {
    "key": "h8",
-   "name": "艾旦资源站",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "h9",
    "name": "乐播资源站",
    "type": 1,
    "api": "https://lbapi9.com/api.php/provide/vod",
@@ -94,10 +84,20 @@
    "ext": ""
   },
   {
-   "key": "h10",
+   "key": "h9",
    "name": "爱奇艺资源站",
    "type": 1,
    "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "h10",
+   "name": "爱坤资源站",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -255,9 +255,9 @@
   },
   {
    "key": "h26",
-   "name": "爱坤资源站",
+   "name": "滴滴资源站",
    "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "api": "https://api.ddapi.cc/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -265,9 +265,9 @@
   },
   {
    "key": "h27",
-   "name": "滴滴资源站",
+   "name": "百度云资源站",
    "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
