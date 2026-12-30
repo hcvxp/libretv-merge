@@ -1,5 +1,5 @@
 {
- "name": "健康源 (28 点播 / 0 直播) · 2026-12-29 19:59",
+ "name": "健康源 (28 点播 / 0 直播) · 2026-12-30 06:34",
  "version": 2,
  "sources": [
   {
@@ -9,6 +9,10 @@
   {
    "name": "鲨鱼资源站",
    "url": "https://shayuapi.com/api.php/provide/vod"
+  },
+  {
+   "name": "小鸡资源站",
+   "url": "https://api.xiaojizy.live/provide/vod"
   },
   {
    "name": "桃花资源站",
@@ -31,10 +35,6 @@
    "url": "https://iqiyizyapi.com/api.php/provide/vod"
   },
   {
-   "name": "爱坤资源站",
-   "url": "https://ikunzyapi.com/api.php/provide/vod"
-  },
-  {
    "name": "暴风资源站",
    "url": "https://bfzyapi.com/api.php/provide/vod"
   },
@@ -53,10 +53,6 @@
   {
    "name": "森林资源站",
    "url": "https://slapibf.com/api.php/provide/vod"
-  },
-  {
-   "name": "小鸡资源站",
-   "url": "https://api.xiaojizy.live/provide/vod"
   },
   {
    "name": "JKUN资源站",
@@ -105,6 +101,10 @@
   {
    "name": "360资源站",
    "url": "https://360zy.com/api.php/provide/vod"
+  },
+  {
+   "name": "爱坤资源站",
+   "url": "https://ikunzyapi.com/api.php/provide/vod"
   },
   {
    "name": "滴滴资源站",
