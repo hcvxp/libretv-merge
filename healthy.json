@@ -1,5 +1,5 @@
 {
- "name": "健康源 (27 点播 / 0 直播) · 2027-01-01 06:58",
+ "name": "健康源 (29 点播 / 0 直播) · 2027-01-01 19:54",
  "version": 2,
  "sources": [
   {
@@ -67,6 +67,10 @@
    "url": "https://apidanaizi.com/api.php/provide/vod"
   },
   {
+   "name": "玉兔资源站",
+   "url": "https://apiyutu.com/api.php/provide/vod"
+  },
+  {
    "name": "豪华资源站",
    "url": "https://haohuazy.com/api.php/provide/vod"
   },
@@ -101,6 +105,10 @@
   {
    "name": "360资源站",
    "url": "https://360zy.com/api.php/provide/vod"
+  },
+  {
+   "name": "猫眼资源",
+   "url": "https://api.maoyanapi.top/api.php/provide/vod"
   },
   {
    "name": "滴滴资源站",
